@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise for Amal 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg,#ffe6f0,#eadfff,#fff0f5);
+    font-family: 'Georgia', serif;
+    color: #75445f;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    padding: 55px 20px;
+}
+
+.sticker {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-10px); }
+}
+
+h1 {
+    font-size: clamp(35px,8vw,55px);
+    color: #bd648e;
+    margin: 20px 0;
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #93617e;
+}
+
+.card {
+    background: rgba(255,255,255,.75);
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 30px 22px;
+    box-shadow: 0 12px 35px #bd8cae40;
+}
+
+button {
+    background: #d77da5;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 27px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    background: #bb638e;
+}
+
+#letter {
+    display: none;
+    margin-top: 30px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {opacity:0; transform:translateY(15px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+h2 {
+    color: #c56d96;
+    margin: 15px 0;
+}
+
+.message {
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.wishes {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.wish {
+    background: #fff0f6;
+    border-radius: 17px;
+    padding: 15px;
+    margin: 13px 0;
+    line-height: 1.6;
+    border: 1px solid #f5d5e4;
+}
+
+.couple {
+    font-size: 40px;
+    margin: 20px;
+}
+
+footer {
+    margin-top: 35px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #a77a96;
+}
+
+.heart {
+    position: fixed;
+    top: -20px;
+    animation: fall linear forwards;
+    pointer-events: none;
+    z-index: 5;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sticker">🐻💗</div>
+
+    <p>✨ A LITTLE NEW YEAR SURPRISE ✨</p>
+
+    <h1>Happy New Year!</h1>
+
+    <div class="subtitle">
+        Made with lots of love, just for you ♡
+    </div>
+
+    <div class="card">
+
+        <h2>Hey Amal! 🧸</h2>
+
+        <p class="message">
+            Before the new year begins, I have a
+            little something special for you.
+            <br><br>
+            A new year, a new chapter and more
+            beautiful memories waiting for us.
+            <br><br>
+            Are you ready to open your surprise?
+        </p>
+
+        <div class="couple">🐰 💌 🐻</div>
+
+        <button onclick="openLetter()">
+            Open your little wish 💗
+        </button>
+
+        <div id="letter">
+
+            <h1>Dear Amal ♡</h1>
+
+            <h2>Welcome to 2027! 🎀</h2>
+
+            <p class="message">
+                Happy New Year, Amal! ❤️
+                <br><br>
+
+                I hope this year brings you all the
+                happiness you deserve. I want to see
+                you achieve your dreams, smile without
+                worries and become the best version
+                of yourself.
+                <br><br>
+
+                Thank you for being a part of my life.
+                I'm sorry for the times I hurt you or
+                made you upset. I hope we learn from
+                our mistakes and understand each other
+                better in this new year.
+                <br><br>
+
+                I don't expect every day to be perfect.
+                I just hope we make the ordinary days
+                special together.
+                <br><br>
+
+                And here's my little list of wishes
+                for us in 2027! 🥹
+            </p>
+
+            <div class="wishes">
+
+                <h2>My 2027 wishes for us 💞</h2>
+
+                <div class="wish">
+                    🧸 More hugs, laughter and silly conversations.
+                </div>
+
+                <div class="wish">
+                    💗 More beautiful memories and little adventures.
+                </div>
+
+                <div class="wish">
+                    🌷 May we always choose understanding over arguments.
+                </div>
+
+                <div class="wish">
+                    🐻 May all your dreams and goals come true.
+                </div>
+
+                <div class="wish">
+                    💌 More random cute messages and unexpected surprises.
+                </div>
+
+                <div class="wish">
+                    🫶 May we support each other through every difficult day.
+                </div>
+
+                <div class="wish">
+                    🌙 More peaceful days, happiness and reasons to smile.
+                </div>
+
+                <div class="wish">
+                    ❤️ And most importantly, more years of making memories together.
+                </div>
+
+            </div>
+
+            <div class="couple">
+                🐻💕🐰
+            </div>
+
+            <h2>One last thing...</h2>
+
+            <p class="message">
+                I hope 2027 is gentle with you.
+                I hope you never stop believing in yourself.
+                And I hope I get to be beside you
+                for many more New Year celebrations.
+                <br><br>
+
+                <strong>Here's to us and our little story. ♡</strong>
+                <br><br>
+
+                Forever wishing you the best,
+                <br>
+                Your favourite person 💗
+            </p>
+
+            <button onclick="celebrate()">
+                One more surprise! 🎆
+            </button>
+
+            <h2 id="final" class="hidden">
+                HAPPY 2027, AMAL! 🥹💗
+            </h2>
+
+        </div>
+    </div>
+
+    <footer>
+        MADE WITH LOVE · 01.01.2027
+    </footer>
+
+</div>
+
+<script>
+
+function openLetter() {
+    document.getElementById("letter").style.display = "block";
+
+    document.querySelector("button").style.display = "none";
+
+    document.getElementById("letter").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function celebrate() {
+    document.getElementById("final").style.display = "block";
+
+    for(let i=0; i<50; i++) {
+        let heart = document.createElement("div");
+
+        heart.className = "heart";
+        heart.innerHTML = ["💗","💕","✨","🎀","💖"][Math.floor(Math.random()*5)];
+
+        heart.style.left = Math.random()*100 + "vw";
+        heart.style.animationDuration = (2+Math.random()*4) + "s";
+        heart.style.fontSize = "25px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(),6000);
+    }
+}
+
+</script>
+
+</body>
+</html>
